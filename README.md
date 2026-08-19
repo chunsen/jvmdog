@@ -1,3 +1,5 @@
+
+
  ### 介绍  
  jvmdog是用来辅助在线分析java代码运行的工具，提供动态修改java代码，监控和修改对象实例，以及动态运行指定代码的功能；  
  整个上分为：
@@ -21,6 +23,7 @@
 #### client命令
 - attach： 将agent attach到目标进程，attach之后就可以执行agent命令
 - detach： 将agent从目标进程detach，detach之后不可用执行agent命令
+- jps： 查询当前主机上的JVM进程信息
 
 #### agent命令
 - 查询实例：根据类名查询进程中存在的实例
@@ -31,4 +34,4 @@
 - 运行代码：在目标进程中运行指定的代码；
 
 ### 测试应用
-可以使用jvmdog-example作为目标应用进行测试：https://github.com/chunsen/jvmdog-example   
+可以使用jvmdog-example作为目标应用进行测试：https://github.com/chunsen/jvmdog-example
